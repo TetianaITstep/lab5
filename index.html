@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <title>Лабораторна робота №5 — Шрифти для веб</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+
+    <link
+      rel="stylesheet"
+      href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css"
+    />
+
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="container">
+        <h1>Лабораторна робота №5</h1>
+        <p class="subtitle">
+          Тема: робота з веб-шрифтами, Google Fonts та іконковими шрифтами
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+     
+      <section id="task-1" class="task">
+        <h2>Завдання 1. Нестандартний шрифт через <code>@font-face</code></h2>
+       ʼ
+
+        <div class="card">
+          <h3 class="custom-font-title">
+            Це заголовок, оформлений нестандартним шрифтом (@font-face)
+          </h3>
+          <p class="custom-font-text">
+            This text is also displayed in a non-standard font that was
+            connected locally via <code>@font-face</code>.
+          </p>
+        </div>
+      </section>
+
+
+      <section id="task-2" class="task">
+        <h2>Завдання 2. Google-шрифт (Montserrat)</h2>
+       
+
+        <div class="card google-font-card">
+          <h3>Приклад тексту з Google-шрифтом Montserrat</h3>
+          <p>
+            Цей абзац оформлено шрифтом <strong>Montserrat</strong>, який
+            підключено через сервіс Google Fonts за допомогою тега
+            <code>&lt;link&gt;</code> у блоці <code>&lt;head&gt;</code>. 
+        </div>
+      </section>
+
+      <section id="task-3" class="task">
+        <h2>Завдання 3. Іконковий шрифт (Line Awesome)</h2>
+      
+
+        <div class="card icons-card">
+          <h3>Приклад використання іконкового шрифта Line Awesome</h3>
+          <div class="icons-row">
+            <div class="icon-item">
+              <i class="las la-user"></i>
+              <span>Профіль</span>
+            </div>
+            <div class="icon-item">
+              <i class="las la-envelope"></i>
+              <span>Повідомлення</span>
+            </div>
+            <div class="icon-item">
+              <i class="las la-heart"></i>
+              <span>Обране</span>
+            </div>
+            <div class="icon-item">
+              <i class="lab la-github"></i>
+              <span>GitHub</span>
+            </div>
+          </div>
+         
+        </div>
+      </section>
+
+
+      <section id="task-4" class="task">
+        <h2>Завдання 4. Пояснення підключення шрифтів</h2>
+        <p class="task-desc">
+          На цій секції зручно посилатися у звіті, коли будеш описувати
+          підключення шрифтів.
+        </p>
+
+        <div class="card code-card">
+          <h3>Фрагмент підключення @font-face (локальний шрифт)</h3>
+          <pre><code>@font-face {
+            font-family: "MyCustomFont";
+            src: url("./fonts/Glipe-Regular.otf") format("opentype");
+            font-weight: normal;
+            font-style: normal;
+          }
+</code></pre>
+        </div>
+
+        <div class="card code-card">
+          <h3>Фрагмент підключення Google-шрифта (Montserrat)</h3>
+          <pre><code>&lt;link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&amp;display=swap" rel="stylesheet"&gt;</code></pre>
+        </div>
+
+        <div class="card code-card">
+          <h3>Фрагмент підключення іконкового шрифта Line Awesome</h3>
+          <pre><code>&lt;link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css"&gt;</code></pre>
+        </div>
+      </section>
+    </main>
+
+  
+  </body>
+</html>
